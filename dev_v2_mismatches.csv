@@ -1,0 +1,81 @@
+﻿idx,message,gold_polarity,pred_polarity,gold_intensity,pred_intensity,confidence,error_type
+1,给我点个赞 我删除你的记忆， 我给你收藏这个唯一的视频 收藏夹就叫大雷，过年的时候才能显示出来[doge_金箍],neutral,positive,2,2,0.8,polarity_wrong
+3,[胜利][脸红],neutral,positive,3,2,0.9,polarity_wrong|intensity_wrong
+5,原来奥利给和耗油跟是同一个词，这传播途径也太抽象了[笑哭],positive,positive,2,3,0.85,|intensity_wrong
+7,老铁，你要脸吗 我来告诉你怎么练肩膀 肩膀分为前束，中束，后束 这个，是练前束/中束/后束 不是这样，这样容易受伤 是这样 现在你就知道 所以老铁，你就试一下 （飞吻）,neutral,neutral,5,1,0.8,|intensity_wrong
+8,照着阅兵来一套得多钱？,neutral,neutral,2,1,0.9,|intensity_wrong
+9,完了上视频了,neutral,neutral,2,1,0.9,|intensity_wrong
+12,最后应该是躺在地上，米饭糊脸，嘴里嚼，然后 [胜利][翻白眼][胜利],neutral,positive,2,3,0.8,polarity_wrong|intensity_wrong
+16,哲别的视频就会有一种平淡的幸福感,positive,positive,2,3,0.9,|intensity_wrong
+20,其实他也开创造，挑战开创造100天不被朋友发现,neutral,neutral,2,1,0.9,|intensity_wrong
+21,这怎么整的像弓箭手大作战一样[热][热],neutral,positive,2,2,0.8,polarity_wrong
+23,tim 后面那个照片出声音真的吓到我了，到底是根据你面部肌肉判断你的发声方式出声音，还是只是单纯的大量用了 tim 的数据集来训练 ai？如果是后者的话，后续 tim 的代言广告，会不会满天飞（指的是那种未经授权，骗人的那种，我看现在的 ai 视频，不仔细辨别已经没有 ai 生成的特征了啊）,negative,neutral,3,1,0.8,polarity_wrong|intensity_wrong
+25,小砍适合玩uno，因为脑雾反过来是uno（🥶）,neutral,positive,2,2,0.8,polarity_wrong
+27,卡丘那个猴俩问题就能解决，1：十二生肖里有吗，2：在成龙历险记里使用有什么效果[笑哭][笑哭][笑哭][笑哭],positive,positive,4,3,0.8,|intensity_wrong
+29,还是李靖狠呐，吃九万空饷外加抚恤金！！,negative,negative,4,3,0.8,|intensity_wrong
+31,真：一早起来发现自己上春晚了_(:з」∠)_,neutral,positive,3,3,0.9,polarity_wrong
+32,腿到用时方恨短[小柯基-春游篇_不要],positive,positive,3,2,0.8,|intensity_wrong
+35,up你走了 我们吃什么啊,neutral,negative,3,3,0.8,polarity_wrong
+37,[嘟嘟],neutral,positive,1,2,0.8,polarity_wrong|intensity_wrong
+42,妖族果然是最好用的炼器材料啊,positive,negative,4,3,0.85,polarity_wrong|intensity_wrong
+44,二相乐园这就结束了吗。火花花，爻老板，姬子，狼尊…太多遗憾，太多离别，为什么，谁能想到我们一开始还想着这一定是个欢愉又轻松的故事。,mixed,negative,3,4,0.9,polarity_wrong|intensity_wrong
+45,大家不用玩了，已经修了[笑哭],positive,positive,3,2,0.85,|intensity_wrong
+46,这枪好用吗[思考]在我的印象里这一直都是何晨光的枪[笑哭],neutral,positive,3,2,0.8,polarity_wrong|intensity_wrong
+47,给AI输入的不亚于一本莎士比亚。,neutral,positive,1,3,0.8,polarity_wrong|intensity_wrong
+48,不知道为啥，我不停的看，不停的评论，之前说华语乐坛老来得子，我怎么感觉华语电影也要老来得子了。说句实话，我们去欧洲得奖的一些电影都在贩卖西方世界对我们的刻板印象，面朝黄土背朝天。我觉得蔡徐坤他这些年的沉淀似乎学会了电影这门语言，叙述的留白，递进恰到好处。沉淀到50岁，阅历的增加，妥妥的大师啊！,mixed,positive,4,4,0.9,polarity_wrong
+54,ai这么好用[doge],positive,positive,3,2,0.9,|intensity_wrong
+55,不经允许就拿别人的图跑ai？,negative,negative,4,3,0.9,|intensity_wrong
+64,什么？？人不是靠幻想才能睡着吗,neutral,negative,2,2,0.8,polarity_wrong
+65,我觉得历史哥提这个所谓的低投票率有潜意识给湾湾找补的意思，从来都没有什么一小撮繁华日本右翼，而是占了大多数，而湾湾也是一样，从来也不是一小部分td份子，而是占了大多数，因为沉默也是一种表态。,negative,negative,4,3,0.9,|intensity_wrong
+66,今天不是我生日，我也不想体验已读乱回，我也不在意消息上的小红点，我也不在意lv6，我也不想发神人语录，总之你就是要给我点赞 ╭( ￣ ▽￣)╭,neutral,positive,3,3,0.8,polarity_wrong
+72,我爷从五年前开始用智能手机，现在已经家里台式，swich，ps5样样精通了，最近甚至在学Ai。。。。,neutral,positive,3,3,0.9,polarity_wrong
+79,我的闺蜜就这样阴我,negative,negative,4,3,0.8,|intensity_wrong
+85,王师傅，有个诈骗叫阿轩跑鞋在你送鞋那一期私聊，私聊我被骗了，顶一下记得举报！！！,negative,negative,5,4,0.9,|intensity_wrong
+86,妈的一场球赛下来，十个人里直接5个狗带[吃瓜],negative,negative,5,3,0.85,|intensity_wrong
+88,等会，你手上那个复制方块确定不是迷你世界的?,neutral,neutral,2,1,0.8,|intensity_wrong
+89,这片现在打十分不成问题，有笑有泪有动作赏析一家人看得津津有味，当然某瓣早就饭圈化了，打分也没有什么参考意义,mixed,mixed,3,4,0.9,|intensity_wrong
+90,没搞明白为啥好多动作电影评分不高，这片放任何时代也妥妥八分以上,positive,positive,4,3,0.9,|intensity_wrong
+91,感觉成龙的电影在豆瓣普遍分数偏低。,neutral,neutral,2,1,0.8,|intensity_wrong
+94,冷知识，人民大会堂本来就是给人民群众开会的地方。你可以理解为这地方就是一个大一点的会议室，只是国家领导人偶尔会用一下而已。,neutral,neutral,2,1,0.0,|intensity_wrong
+95,现在弹幕比足球本身精彩。 以前看球，集锦根本没解说，没得理解，根本看不懂。 现在好了，全看集锦，理解也跟着集锦理解。 全是主队球迷，赢了就夸，输了就喷。怎么赢的不知道，怎么输的也不知道。 反正弹幕喷我也跟着喷，弹幕夸我也跟着夸。 一群二愣子。,mixed,negative,5,4,0.9,polarity_wrong|intensity_wrong
+96,这场球格列兹曼年轻5岁可能10比0 了,neutral,neutral,2,1,0.8,|intensity_wrong
+99,看歌词感觉是写回忆的吧，感觉每一句都写到我的心巴上……我记忆中的童年，颜色好像是浅绿的，是春季刚下了雨的雾蒙蒙的天气，凉爽又有点冷，很潮湿。这种天气里的我好像每天都很悠闲，那时的生活很纯粹，每天都很快乐，简单但又不单调，经常去村里的小树林和草地上逛，然后摘点野花野草回家给大人看。那时好像都没有时间的概念，能一直玩很久很久。白天在床上玩各种东西，中午吃完饭坐在楼下晒太阳，听鸟叫声，听雨声，听雷声，听风声，那时跟自然、老家还有家人的联系真的很紧密…我以为，一切都不会变，春夏秋冬，阴晴雨雪，白天黑夜，就这样一天天过着，但是不知道什么时候，渐渐都变了，我到了镇上，另一个家，我回老家的时间好像越来越少，我的生活好像越来越重复单调，每天被同学老师学习社交缠绕，没有休息的机会，就连老家也变得令我陌生，门口的大树被砍掉了，对面的那栋房子也空了，我也不再能够变回小孩子了，那些美好，那些感觉，融化在我的记忆和潜意识里，封存在那个下着雨的春天的早晨……,mixed,mixed,3,4,0.9,|intensity_wrong
+100,为什么？为什么明明我已经很努力的，想要活下去了 为什么他们都想让我死呢？ 为什么我生的就好像是为了死亡而存在呢？ 为什么有那么想说的能说的到头来欲言又止。[大哭] 明明我也是个孩子，谁不会去追求幸福。 可为什么还是要骂我呢,negative,negative,5,4,0.9,|intensity_wrong
+103,我服了，我主玩龙龟的！你就不能给我龙龟也整个告白气球吗？,negative,negative,4,3,0.8,|intensity_wrong
+104,好好好 红buff表白 [银魂_justaway]直接一个红温,positive,positive,3,4,0.9,|intensity_wrong
+108,想起一个笑话，倒数第一和倒数第二准备作弊，考前用一个月时间学会了摩斯密码，考场上打信号 倒一问倒二：第一题怎么做？ 倒二回复：我也不知道啊！,neutral,neutral,2,1,0.9,|intensity_wrong
+111,原来雨姐和科比都加入你们影视飓风了吗[星星眼],neutral,neutral,2,1,0.8,|intensity_wrong
+117,解我不会写怎么办,neutral,neutral,1,2,0.8,|intensity_wrong
+124,凋零会放凋零骷髅？那就是说，量产下界之星，现在只需要一只凋零骷髅就可以了？[思考],neutral,neutral,2,1,0.8,|intensity_wrong
+125,PS:早期版本的末影龙就是这样到处乱飞的。唯一的区别就是早期版本末影龙还会主动来怼你,neutral,neutral,2,1,0.9,|intensity_wrong
+126,本期省流[脱单doge],neutral,positive,2,2,0.9,polarity_wrong
+127,我在想碰到的那些鬼，他们个个都有情有义,neutral,positive,3,3,0.8,polarity_wrong
+129,因为谈鬼就要谈最主要的死因，古代底层男性的死因多是劳役和征兵，写了就是碰都不能碰的滑梯了（憋笑）而被谋杀和被堕被打死坠河等等私人原因没有牵扯，当然是随便写。然后战乱时期也有为了引起众人抗外敌也有写男鬼战死沙场一腔豪情的。,neutral,neutral,2,1,0.8,|intensity_wrong
+132,尼玛，我还得爬一次刀山[惊讶],negative,negative,5,4,0.9,|intensity_wrong
+135,其实康师傅里是有牛肉的[doge_金箍]，因为美国进口肉制品很麻烦所以美国卖的康师傅都叫“红烧牛肉味”，用豆制品替代的肉，特制版。,neutral,neutral,2,1,0.9,|intensity_wrong
+136,怎么悄悄发布了不通知我？？？[生气][生气][生气],negative,negative,5,4,0.9,|intensity_wrong
+137,柴西，出远门，求生的装备一定要带全，你这一次是上帝眷顾你们，小小的失误可能带来不可预估的后果。,negative,negative,2,3,0.85,|intensity_wrong
+138,想盖一个“让星炬不熄”的楼！！！,positive,positive,5,4,0.9,|intensity_wrong
+142,bob!还是一对,neutral,neutral,2,1,0.0,|intensity_wrong
+144,金融民工表示起床醒来第一眼先看外盘，有没有出大幺蛾子[疑惑],neutral,neutral,2,1,0.8,|intensity_wrong
+147,喜欢想装b就准备好足够的钱 直接保底出 可要可不要就随便抽几发碰碰运气 欧皇多短命 去跟他们计较什么 没啥意思[doge],negative,positive,3,2,0.8,polarity_wrong|intensity_wrong
+150,好家伙没注意看以为是小米,neutral,neutral,2,1,0.0,|intensity_wrong
+154,弹幕有网友跑刀60分钟最低1000万，不知道怎么做到的,neutral,neutral,2,1,0.9,|intensity_wrong
+156,满命黄泉终于有着落了。（零氪党）,positive,positive,3,2,0.8,|intensity_wrong
+158,笑死我了，这游戏虽然是类gta但是比gta抽象多了，不愧是咱老中独有的幽默感,mixed,positive,3,4,0.9,polarity_wrong|intensity_wrong
+165,发这种干货的视频怕不是小陈在考本复习正好拿我们当复习材料了。。。,negative,negative,2,3,0.8,|intensity_wrong
+166,每日一问，证考了没[doge],neutral,positive,2,2,0.8,polarity_wrong
+168,谁懂新的联动活动只有巴克什没有的救赎感，现在绝巴老塞多的一匹，跑刀也不好跑，联动活动还没有，力竭了[笑哭][笑哭],mixed,negative,3,4,0.9,polarity_wrong|intensity_wrong
+171,这孩子真坚强，哦，不能称之为孩子，这个人真的很坚强，祝后续一切顺利，大难不死必有后福。,positive,positive,4,3,0.9,|intensity_wrong
+172,雷霆素材和神人剪辑,neutral,positive,3,3,0.9,polarity_wrong
+173,@__唄__ 帮我刷一万遍这个视频谢谢喵,neutral,positive,3,3,0.8,polarity_wrong
+175,他们举办地点在这[doge],neutral,positive,2,2,0.8,polarity_wrong
+176,完了，这波贪了[笑哭]该春晚看的,positive,positive,2,3,0.8,|intensity_wrong
+178,希希芙应该加入维多利亚家政当女仆，这样就可以挣很多钱 因为，仆芙钱进[doge],positive,positive,3,2,0.9,|intensity_wrong
+180,神TM肿瘤，你是真有意思,negative,negative,5,4,0.9,|intensity_wrong
+184,你说这东西耗时间我认了，但是耗时不等于东西好，更不等于东西贵，现代 cnc 雕刻机 激光雕刻机，千百倍效率，精度更不是一个量级，有些古法只适合做视频，不适合做商品,negative,mixed,3,3,0.9,polarity_wrong
+189,别再说什么男的理性了，还光吐槽解决不了问题，人家是成年人用别人教吗？诉苦懂吗？懂什么叫诉苦吗？人家这个时候需要的无条件支持，然后就能自己解决事情了,negative,negative,3,4,0.9,|intensity_wrong
+193,无论是黑他采访，吃饭，还是发型，说白了都是不想承认他实力不足的事实，很多人刻在骨子里的思维，就像“我家孩子可聪明了，就是没好好学习”一样。,negative,negative,3,4,0.9,|intensity_wrong
+195,省流: 大家不要污蔑小杨历史最差，仅是历史倒数第四差而已[doge],positive,negative,3,3,0.85,polarity_wrong
+198,过年了看点高兴的吧，燕云二傻（三傻赵二缺席）祝您新年快乐！平安喜乐棒棒棒！冯大哥一如既往负责搞笑[吃瓜],positive,positive,4,3,0.9,|intensity_wrong
+203,省流：入职影视飓风会拍你割包皮,negative,negative,3,4,0.9,|intensity_wrong

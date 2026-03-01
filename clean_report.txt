@@ -1,0 +1,7 @@
+Input rows: 9994
+After filtering (nonempty + valid chars>=2 + len>=3): 9861
+Before dedup: 9861
+After dedup (rpid then message): 9619
+
+Column summary:
+bvid, aid, title, rpid, ctime, like, reply_count, message

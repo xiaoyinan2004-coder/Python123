@@ -1,0 +1,26 @@
+=== DEV 标注验收报告（CSV）===
+输入文件: gold_label_dev_labeled.csv
+总行数: 205
+
+【空值统计】
+polarity 空值数: 0
+intensity 空值数: 0
+
+【非法值统计】
+polarity 非法值数: 0
+intensity 非法值数: 0
+
+【polarity 分布】
+polarity
+positive    70
+neutral     67
+negative    56
+mixed       12
+
+【intensity 分布】
+intensity
+1    76
+2    38
+3    45
+4    30
+5    16

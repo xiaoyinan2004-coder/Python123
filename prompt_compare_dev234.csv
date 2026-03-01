@@ -1,0 +1,4 @@
+﻿file,path,total,json_parse_rate,polarity_acc,polarity_macro_f1,intensity_mae,intensity_scored_n,valid_gold_polarity_n
+pred_deepseek_dev_v3.jsonl,pred_deepseek_dev_v3.jsonl,205,1.0,0.873171,0.830425,0.356098,205,205
+pred_deepseek_dev_v2.jsonl,pred_deepseek_dev_v2.jsonl,205,1.0,0.858537,0.816,0.336585,205,205
+pred_deepseek_dev_v1.jsonl,pred_deepseek_dev_v1.jsonl,205,1.0,0.790244,0.720926,0.356098,205,205

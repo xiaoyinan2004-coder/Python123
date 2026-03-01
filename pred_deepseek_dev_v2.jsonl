@@ -1,0 +1,205 @@
+{"idx": 0, "message": "秦始皇。一米九。兵马俑一米八。那时候正常人真一米六？", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 2, "confidence": 0.8}}
+{"idx": 1, "message": "给我点个赞 我删除你的记忆， 我给你收藏这个唯一的视频 收藏夹就叫大雷，过年的时候才能显示出来[doge_金箍]", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 2, "message": "为啥啊[笑哭]我一听到“猫，你去把老鼠打败！”这句话就莫名的想笑[笑哭][笑哭]是我笑点出问题了吗", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 3, "message": "[胜利][脸红]", "gold_polarity": "neutral", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.9}}
+{"idx": 4, "message": "最开始是重生之我在b站当up主（7），到最后变成重生之我在b站当up主（8），还多了一个人", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 5, "message": "原来奥利给和耗油跟是同一个词，这传播途径也太抽象了[笑哭]", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.85}}
+{"idx": 6, "message": "这还有救吗[笑哭]", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 7, "message": "老铁，你要脸吗 我来告诉你怎么练肩膀 肩膀分为前束，中束，后束 这个，是练前束/中束/后束 不是这样，这样容易受伤 是这样 现在你就知道 所以老铁，你就试一下 （飞吻）", "gold_polarity": "neutral", "gold_intensity": "5", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 8, "message": "照着阅兵来一套得多钱？", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 9, "message": "完了上视频了", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 10, "message": "奶，您孙子往游戏里充钱了下集改凌迟吧[微笑]", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 11, "message": "本以为是回忆录，没想到是预告片", "gold_polarity": "mixed", "gold_intensity": "3", "pred": {"polarity": "mixed", "intensity": 3, "confidence": 0.8}}
+{"idx": 12, "message": "最后应该是躺在地上，米饭糊脸，嘴里嚼，然后 [胜利][翻白眼][胜利]", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 13, "message": "怎么上来直接恶堕了啊，要完全吃不惯，但是因为被录下来只能后续再去吃炒菜，最后慢慢爱上了才对啊！中间要穿插回去找王姐吃面，但是清汤寡水的面已经不能满足被重油重口的炒菜暴力摧残的味蕾，最终只能一次次继续去吃炒菜，然后当王姐看到直播，自己食客点菜时的丑态立刻飞奔过来想着拦住他不让他吃，结果到了才发现食客正站在炒菜店的门口笑盈盈的看着她问她怎么了，而此刻王姐才发现那根本不是什么直播而是录播，一切早已结束。而此刻，笑着说抱歉明天会去吃面条的食客嘴角还挂着刚刚水煮肉的辣椒碎", "gold_polarity": "mixed", "gold_intensity": "3", "pred": {"polarity": "mixed", "intensity": 3, "confidence": 0.8}}
+{"idx": 14, "message": "可是外国小孩真吸鸦片[笑哭]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 15, "message": "外国孩子不玩手机，是因为外国孩子在玩电脑[笑哭]", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 16, "message": "哲别的视频就会有一种平淡的幸福感", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 17, "message": "碳碳长得十分甚至九分的帅气啊，兄弟你好香😋😋😋", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.95}}
+{"idx": 18, "message": "这大概就是为什么要禁止未成年人出镜了，即便不是刻意，但还是因此得到了牟利和流量", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 19, "message": "@小明剑魔 来看看别人幸福生活[傲娇][傲娇]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 20, "message": "其实他也开创造，挑战开创造100天不被朋友发现", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 21, "message": "这怎么整的像弓箭手大作战一样[热][热]", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 22, "message": "迷弟啥时候女装啊", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 2, "confidence": 0.8}}
+{"idx": 23, "message": "tim 后面那个照片出声音真的吓到我了，到底是根据你面部肌肉判断你的发声方式出声音，还是只是单纯的大量用了 tim 的数据集来训练 ai？如果是后者的话，后续 tim 的代言广告，会不会满天飞（指的是那种未经授权，骗人的那种，我看现在的 ai 视频，不仔细辨别已经没有 ai 生成的特征了啊）", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 24, "message": "太好了大家都会死", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 25, "message": "小砍适合玩uno，因为脑雾反过来是uno（🥶）", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 26, "message": "花生小潮", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.0}}
+{"idx": 27, "message": "卡丘那个猴俩问题就能解决，1：十二生肖里有吗，2：在成龙历险记里使用有什么效果[笑哭][笑哭][笑哭][笑哭]", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 28, "message": "野牛冲锋枪怎么装弹鼓[思考]不就67发9x18弹桶，53发9x19弹桶和35发7.62x25弹匣？", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 2, "confidence": 0.9}}
+{"idx": 29, "message": "还是李靖狠呐，吃九万空饷外加抚恤金！！", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 30, "message": "李健太会唱了唱的太好了，库库循环中[星星眼]", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.95}}
+{"idx": 31, "message": "真：一早起来发现自己上春晚了_(:з」∠)_", "gold_polarity": "neutral", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 32, "message": "腿到用时方恨短[小柯基-春游篇_不要]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 33, "message": "@给予久远", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.0}}
+{"idx": 34, "message": "@吾乃星月夜 这波贪了，应该留着春晚看的。", "gold_polarity": "negative", "gold_intensity": "2", "pred": {"polarity": "negative", "intensity": 2, "confidence": 0.8}}
+{"idx": 35, "message": "up你走了 我们吃什么啊", "gold_polarity": "neutral", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 36, "message": "果然销冠在哪都是销冠", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 37, "message": "[嘟嘟]", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 38, "message": "老陈的这个待遇是非限定最好的吧，这个ep的制作绝对限定水准了，还有专属独立的pv", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 39, "message": "作为少数异格之后仍然留有遗憾的干员，从未想过还有弥补的机会；以为万重山已经是对水陈缺憾的最后一块补丁，不曾想柳暗花明又一村。 从离开龙门共斩黑蛇，立志建立一个一视同仁的审判之地，到荒野上渺无人烟对本心的孤独思考；多索雷斯认识到世间存在一抹精致的灰，也养蓄成重返大炎后赤霄上的锐芒。 重新扎回的马尾仿佛人生若只如初见，又把我带回了那个爱上宁折不弯的陈晖洁的明媚夏天。德才兼备须藏晖，陈善闭邪莫太洁。终于无须藏晖了，陈sir", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.95}}
+{"idx": 40, "message": "这帧还怪美的", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 41, "message": "别怕，蚊子，死不可怕，死是凉爽的夏夜，可供蚊无忧无虑地安眠[滑稽]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.85}}
+{"idx": 42, "message": "妖族果然是最好用的炼器材料啊", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 43, "message": "可以啊，我靠，这个真可以啊，我去推荐一下帮你涨热度", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 44, "message": "二相乐园这就结束了吗。火花花，爻老板，姬子，狼尊…太多遗憾，太多离别，为什么，谁能想到我们一开始还想着这一定是个欢愉又轻松的故事。", "gold_polarity": "mixed", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 45, "message": "大家不用玩了，已经修了[笑哭]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.85}}
+{"idx": 46, "message": "这枪好用吗[思考]在我的印象里这一直都是何晨光的枪[笑哭]", "gold_polarity": "neutral", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 47, "message": "给AI输入的不亚于一本莎士比亚。", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 48, "message": "不知道为啥，我不停的看，不停的评论，之前说华语乐坛老来得子，我怎么感觉华语电影也要老来得子了。说句实话，我们去欧洲得奖的一些电影都在贩卖西方世界对我们的刻板印象，面朝黄土背朝天。我觉得蔡徐坤他这些年的沉淀似乎学会了电影这门语言，叙述的留白，递进恰到好处。沉淀到50岁，阅历的增加，妥妥的大师啊！", "gold_polarity": "mixed", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 49, "message": "想起了之前看的一个电子杂志拍摄的幕后，那个老师说：蔡徐坤跟其他的不一样，是一个有艺术追求，有艺术审美的人，说的真的太对了", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 50, "message": "关注这个up很久了，说个真心的建议，视频文案不要用ai了，很明显。", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 51, "message": "哎呀， AI就是好啊，像这种修复老照片，以前还得花钱好几十块钱一张，现在元宝就搞定了。", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 52, "message": "这剧情……不能琢磨，一琢磨这背后的故事一宿都说不完。[笑哭]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.85}}
+{"idx": 53, "message": "头发一扎，我以为广发要交代在车里了[辣眼睛][辣眼睛][辣眼睛]", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 54, "message": "ai这么好用[doge]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.9}}
+{"idx": 55, "message": "不经允许就拿别人的图跑ai？", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.9}}
+{"idx": 56, "message": "我就像一直狗，在路边看见一坨💩，冲上去尝了一口，结果发现是巧克力，一边死亡，一边品尝不属于自己的甜蜜", "gold_polarity": "mixed", "gold_intensity": "4", "pred": {"polarity": "mixed", "intensity": 4, "confidence": 0.9}}
+{"idx": 57, "message": "还真是一发入魂", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.85}}
+{"idx": 58, "message": "这创作完全没有瓶颈吗━━━∑(ﾟ□ﾟ*川━", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 59, "message": "@砂糖雨盐 @雀翎岚音 @伊卡洛斯的第三翼 @普通的阿珊 @某不知名网文作家 @路过的毛线 @-SPHRAGIS- @梦牵城 @好耶洁洁的塔", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 60, "message": "从隔壁来的[doge]b站竟然不火", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 61, "message": "在我们云南一般都是纹见手青。 [doge][doge]", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.9}}
+{"idx": 62, "message": "大家一定看到结尾用丈母娘语音那段[doge][doge][doge]我愿称之为今年最硬控的一次！这层替元宝安排一个100🧧来吧！留👇", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 63, "message": "我觉得这个视频的逻辑很诡异啊？为什么默认“幻想”一定是由于“现实太苦了”才会出现的呢？视频才仅仅过去1：32秒，就开始往“批评不如别人家的孩子”“被反复告知自己不够好”等等，但是这和幻想的出现没有必然因果关系。视频中将这两件事强行偶联，难道不是一种诱导吗？我点开只是因为感觉“原来我的现象并非偶然，想知道其生物学意义已经助眠原因”，并不想听别人告诉我“因为你生活太苦了你才幻想”[疑惑]", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.9}}
+{"idx": 64, "message": "什么？？人不是靠幻想才能睡着吗", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "negative", "intensity": 2, "confidence": 0.8}}
+{"idx": 65, "message": "我觉得历史哥提这个所谓的低投票率有潜意识给湾湾找补的意思，从来都没有什么一小撮繁华日本右翼，而是占了大多数，而湾湾也是一样，从来也不是一小部分td份子，而是占了大多数，因为沉默也是一种表态。", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.9}}
+{"idx": 66, "message": "今天不是我生日，我也不想体验已读乱回，我也不在意消息上的小红点，我也不在意lv6，我也不想发神人语录，总之你就是要给我点赞 ╭( ￣ ▽￣)╭", "gold_polarity": "neutral", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 67, "message": "原来在直播中偷雀巢剧本的是你啊[doge][doge][doge]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 68, "message": "真的是，我们只是喜欢了一个不那么大众的圈子，即使他不完美，但世界上本就没有完美的事物，福瑞的本意是好的，那个人喜欢福瑞的人会像网上说的一样，那都是谣言，每个圈子都有小鬼，每个圈子都有不理智的人，但他祸不及那些真正爱这个圈子的人，现实生活很不堪，大家希望找个地方，一个自己喜欢的环境，找到自己喜欢的事物，福瑞很包容，很友好，我们不排除那些在网上骂人的，但他大部分群体是很友善的，喜欢毛茸茸不代表着软弱，只是找到了自己爱好的另一种表达。 愿看到这条评论的每一个人都能成为自己生活中那颗明亮的晓星！", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 69, "message": "审核：请输入文本", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.0}}
+{"idx": 70, "message": "哎，不是我们爸妈落伍了，是我们没带着他们走向新世界啊[难过]，他们被时代抛弃了，我们被时代裹挟着前进，当我们回首时整与他们原来越远，但是却没胆量停下脚步等等他们。", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.9}}
+{"idx": 71, "message": "这就不得不说我跟我妈聊天记录了[doge]", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 72, "message": "我爷从五年前开始用智能手机，现在已经家里台式，swich，ps5样样精通了，最近甚至在学Ai。。。。", "gold_polarity": "neutral", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 73, "message": "画幅比例前后有点割裂啊 确定不裁裁嘛 阿怪[胆大党_微笑]", "gold_polarity": "negative", "gold_intensity": "2", "pred": {"polarity": "negative", "intensity": 2, "confidence": 0.8}}
+{"idx": 74, "message": "这是春晚的节奏啊[笑哭][笑哭][笑哭]", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 75, "message": "🌟《X的悲剧》第一回 于3月14号更新，此后改为半月更； 🌟“直播版·点到为止”每周五、六晚19:00直播讲书，正在讲书《大唐狄公案》《貔貅行》《凶宅笔记》《名侦探的守则》等等，录播以充电视频放出，感谢您的支持！ 🌟“愚者商店”正在热售：名侦探徽章、【奎因授权】希腊棺材主题卫衣等等推理周边，欢迎光临！ https://b23.tv/mall-FzxJKh3GG-tsyc https://b23.tv/mall-FzxJKh3GG-7E97l https://b23.tv/mall-FzxJKh3GG-2hvFa https://b23.tv/mall-FzxJKh3GG-15sf1P1lfXc", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.95}}
+{"idx": 76, "message": "这个副本最大的问题就是怎么打赢那个语言层汤玛丽[笑哭]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 77, "message": "单人组毫无游戏体验啊，唯一能做的只有敲棺材，还可能招来怪物，待着不动又会被夺舍。若等其他人汇合，真相被盲盒哥公布，自己院长的身份反而成了累赘，基本是死局了。", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 78, "message": "三人队：（哒，哒，哒哒哒） 二人队：（哒，哒，哒哒哒） （跳一跳组队） （找到跑刀的鼠鼠） （撤离成功）", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 79, "message": "我的闺蜜就这样阴我", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 80, "message": "颠倒童话这系列我好喜欢后面会不会出妲己的呢", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 81, "message": "关于我换了吕布典藏，以为我还觉得不亏的🤡", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.9}}
+{"idx": 82, "message": "人形怪尤其是超雄兄弟这种体型大动作明显了的其实熟悉招式了之后还比较好理解 恶心的怪一个是弩手，红光亮了不知道目标是不是你主控，闪也不是不闪也不是 另一个是虫子，无红光无前摇一口痰-1200，你还得盯着他半遮半掩的嘴里看看他有没有含着痰准备tui出来", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 83, "message": "给你们看看我的小羊单人", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 84, "message": "出个10期[星星眼] 打一把全场 不感想有多惊艳[doge_金箍]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 85, "message": "王师傅，有个诈骗叫阿轩跑鞋在你送鞋那一期私聊，私聊我被骗了，顶一下记得举报！！！", "gold_polarity": "negative", "gold_intensity": "5", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 86, "message": "妈的一场球赛下来，十个人里直接5个狗带[吃瓜]", "gold_polarity": "negative", "gold_intensity": "5", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 87, "message": "@泣杉@桑心大花鱼@顽泥中出鱼@青鹧-淩澜汐梦@何必要那么多的借口@墨抚繁露-溟煦@-冰镇柠檬茶-@雨夜影风@牛顿但是哈雷@鲸途之海-然", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.0}}
+{"idx": 88, "message": "等会，你手上那个复制方块确定不是迷你世界的?", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 89, "message": "这片现在打十分不成问题，有笑有泪有动作赏析一家人看得津津有味，当然某瓣早就饭圈化了，打分也没有什么参考意义", "gold_polarity": "mixed", "gold_intensity": "3", "pred": {"polarity": "mixed", "intensity": 4, "confidence": 0.9}}
+{"idx": 90, "message": "没搞明白为啥好多动作电影评分不高，这片放任何时代也妥妥八分以上", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 91, "message": "感觉成龙的电影在豆瓣普遍分数偏低。", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 92, "message": "评论区像是看见北京上海ip就喊误闯天家和梨花飘落的那种人[笑哭]", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 93, "message": "人民大会堂，30块钱预约，学生票15块，而且并不难抢。评论区有些人真的愚蠢且自卑", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 94, "message": "冷知识，人民大会堂本来就是给人民群众开会的地方。你可以理解为这地方就是一个大一点的会议室，只是国家领导人偶尔会用一下而已。", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.0}}
+{"idx": 95, "message": "现在弹幕比足球本身精彩。 以前看球，集锦根本没解说，没得理解，根本看不懂。 现在好了，全看集锦，理解也跟着集锦理解。 全是主队球迷，赢了就夸，输了就喷。怎么赢的不知道，怎么输的也不知道。 反正弹幕喷我也跟着喷，弹幕夸我也跟着夸。 一群二愣子。", "gold_polarity": "mixed", "gold_intensity": "5", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 96, "message": "这场球格列兹曼年轻5岁可能10比0 了", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 97, "message": "到底是谁一直在贬低西蒙尼教练？", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 98, "message": "这是老资历[Ave Mujica_开心]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 99, "message": "看歌词感觉是写回忆的吧，感觉每一句都写到我的心巴上……我记忆中的童年，颜色好像是浅绿的，是春季刚下了雨的雾蒙蒙的天气，凉爽又有点冷，很潮湿。这种天气里的我好像每天都很悠闲，那时的生活很纯粹，每天都很快乐，简单但又不单调，经常去村里的小树林和草地上逛，然后摘点野花野草回家给大人看。那时好像都没有时间的概念，能一直玩很久很久。白天在床上玩各种东西，中午吃完饭坐在楼下晒太阳，听鸟叫声，听雨声，听雷声，听风声，那时跟自然、老家还有家人的联系真的很紧密…我以为，一切都不会变，春夏秋冬，阴晴雨雪，白天黑夜，就这样一天天过着，但是不知道什么时候，渐渐都变了，我到了镇上，另一个家，我回老家的时间好像越来越少，我的生活好像越来越重复单调，每天被同学老师学习社交缠绕，没有休息的机会，就连老家也变得令我陌生，门口的大树被砍掉了，对面的那栋房子也空了，我也不再能够变回小孩子了，那些美好，那些感觉，融化在我的记忆和潜意识里，封存在那个下着雨的春天的早晨……", "gold_polarity": "mixed", "gold_intensity": "3", "pred": {"polarity": "mixed", "intensity": 4, "confidence": 0.9}}
+{"idx": 100, "message": "为什么？为什么明明我已经很努力的，想要活下去了 为什么他们都想让我死呢？ 为什么我生的就好像是为了死亡而存在呢？ 为什么有那么想说的能说的到头来欲言又止。[大哭] 明明我也是个孩子，谁不会去追求幸福。 可为什么还是要骂我呢", "gold_polarity": "negative", "gold_intensity": "5", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 101, "message": "我的人生阴雨连绵，雨水冲刷了记忆，磨平了个性的棱角 阳光短暂的落在阴影中，有人拉住了我的手 …… 如果每年那如期而至的雨，是穿越会过去的密钥，该有多好呢 穿过无尽雨幕，踏过片片落花 前方或许是有阳光的吧 我们也许会在雨季边境的两端，重逢吧", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 102, "message": "他到底是不是要跟周杰伦告白", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 2, "confidence": 0.8}}
+{"idx": 103, "message": "我服了，我主玩龙龟的！你就不能给我龙龟也整个告白气球吗？", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 104, "message": "好好好 红buff表白 [银魂_justaway]直接一个红温", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 105, "message": "确定没有装摄像头吗，这真的不是剧本，这真的是我的小时候，死去的回忆再次袭来，今年开车车回去，拽死他们", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 106, "message": "我已经彻底忘记娇娇是个女生了，演得出神入化了", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 107, "message": "爸爸这边的亲戚相处起来真的奇怪很有共鸣", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 108, "message": "想起一个笑话，倒数第一和倒数第二准备作弊，考前用一个月时间学会了摩斯密码，考场上打信号 倒一问倒二：第一题怎么做？ 倒二回复：我也不知道啊！", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 109, "message": "[doge_金箍][doge_金箍][doge_金箍]一眼鉴定为全练括约肌了，忘记复习了", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 110, "message": "能记住这暗号，所以只是考了18分吗？", "gold_polarity": "negative", "gold_intensity": "2", "pred": {"polarity": "negative", "intensity": 2, "confidence": 0.8}}
+{"idx": 111, "message": "原来雨姐和科比都加入你们影视飓风了吗[星星眼]", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 112, "message": "这期内容和创意很好，可以----了[25年度表情包_一]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 113, "message": "终于看到刘拖地做ai了（ai是拼音）[打call]现在才知道科比和一些人物其实是假死脱身加入你们了", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 114, "message": "好可爱的青衣前辈[少女乐队的呐喊表情包_献花]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 115, "message": "省流：3000", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 116, "message": "7777+8888不等于15151515吗[疑惑]", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 117, "message": "解我不会写怎么办", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 2, "confidence": 0.8}}
+{"idx": 118, "message": "失业加没对象，家里已经呆不住了，只能去我们这图书馆呆一天", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 119, "message": "回家第5天，我妈看我的眼神已经隐隐有点不爽了[笑哭][笑哭][笑哭]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 120, "message": "回家前三天，国家保护动物 回家三天后，四害里面排老五[捂脸]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 121, "message": "一个大一统的缅甸对🇨🇳有利吗？显然是极其不利的。自古远交近攻，骂🇬🇧的一定要狠狠骂，它们的雷埋得好啊，好就好在既对我们有利，这群白皮🐖还背了骂名。[笑]", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 122, "message": "带英真的是搅屎棍，不做人啊", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 123, "message": "不会有神人觉得现在缅甸军政府敏大将就是好的吧 就因为他反美？", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.9}}
+{"idx": 124, "message": "凋零会放凋零骷髅？那就是说，量产下界之星，现在只需要一只凋零骷髅就可以了？[思考]", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 125, "message": "PS:早期版本的末影龙就是这样到处乱飞的。唯一的区别就是早期版本末影龙还会主动来怼你", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 126, "message": "本期省流[脱单doge]", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.9}}
+{"idx": 127, "message": "我在想碰到的那些鬼，他们个个都有情有义", "gold_polarity": "neutral", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 128, "message": "因为男性的特有的死法徭役和战争不好写吧，女鬼还可以编点各种各样的理由，顺便挑拨一下敏感的男女问题增加话题量，服徭役和战争死的怎么编啊，要么没啥戏剧性，要么场面太宏大不好写，写了也不会有话题量，吃力不讨好，再就是女鬼太具代表性了，导致一堆不想创新垃圾编剧都养成路径依赖了，中式恐怖的传播途径都是资本啊，资本就是这么势利", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.9}}
+{"idx": 129, "message": "因为谈鬼就要谈最主要的死因，古代底层男性的死因多是劳役和征兵，写了就是碰都不能碰的滑梯了（憋笑）而被谋杀和被堕被打死坠河等等私人原因没有牵扯，当然是随便写。然后战乱时期也有为了引起众人抗外敌也有写男鬼战死沙场一腔豪情的。", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 130, "message": "格局还是太小了，psp两部和升天应该也带上的，还是说123正传先捞一下，三个外传看反响再捞一下也不是不可能[吃瓜]", "gold_polarity": "negative", "gold_intensity": "2", "pred": {"polarity": "negative", "intensity": 2, "confidence": 0.8}}
+{"idx": 131, "message": "就重制了标题？画饼这方面还是索索强[笑哭]", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 132, "message": "尼玛，我还得爬一次刀山[惊讶]", "gold_polarity": "negative", "gold_intensity": "5", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 133, "message": "免费奶茶没嫖的来一下[doge]", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.9}}
+{"idx": 134, "message": "康师傅96年杀的一头牛，到现在还没用完[doge]", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 135, "message": "其实康师傅里是有牛肉的[doge_金箍]，因为美国进口肉制品很麻烦所以美国卖的康师傅都叫“红烧牛肉味”，用豆制品替代的肉，特制版。", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 136, "message": "怎么悄悄发布了不通知我？？？[生气][生气][生气]", "gold_polarity": "negative", "gold_intensity": "5", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 137, "message": "柴西，出远门，求生的装备一定要带全，你这一次是上帝眷顾你们，小小的失误可能带来不可预估的后果。", "gold_polarity": "negative", "gold_intensity": "2", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 138, "message": "想盖一个“让星炬不熄”的楼！！！", "gold_polarity": "positive", "gold_intensity": "5", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 139, "message": "谢谢陆医生[鸣潮·共鸣与群星_做笔记]", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.9}}
+{"idx": 140, "message": "我想留在大家身边，从过去一同迈向明天", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 141, "message": "🐴：“给我擦蹄铁！”", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 142, "message": "bob!还是一对", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.0}}
+{"idx": 143, "message": "100讚拿來當頭像", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 144, "message": "金融民工表示起床醒来第一眼先看外盘，有没有出大幺蛾子[疑惑]", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 145, "message": "终于发现这些精致视频的核心了[喜极而泣]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 146, "message": "天乐，您这是怎么了[笑哭]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 147, "message": "喜欢想装b就准备好足够的钱 直接保底出 可要可不要就随便抽几发碰碰运气 欧皇多短命 去跟他们计较什么 没啥意思[doge]", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 148, "message": "评论区的人也就只配被威龙突然喷气出来吓一跳了[笑哭]", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 149, "message": "在雪地里面都能跑的这么强？ 确实稳", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 150, "message": "好家伙没注意看以为是小米", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.0}}
+{"idx": 151, "message": "做个小调研，给你20w过年开什么车回家？[doge]", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 152, "message": "难怪挨打呀，按这个比例来说，一天才到500，这不得饿死", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 153, "message": "兄弟们、视频中同款商行是我自己运营很久的一个小商行，最近想出哈夫币的兄弟 可以来看看看 效率高服务好！混口饭吃 谢谢☺️ https://b23.tv/cm-cmt-1-1UEOo", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 154, "message": "弹幕有网友跑刀60分钟最低1000万，不知道怎么做到的", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 155, "message": "还是有脑选花火吧", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.85}}
+{"idx": 156, "message": "满命黄泉终于有着落了。（零氪党）", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 157, "message": "握草 主播说了几个握草", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.8}}
+{"idx": 158, "message": "笑死我了，这游戏虽然是类gta但是比gta抽象多了，不愧是咱老中独有的幽默感", "gold_polarity": "mixed", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 159, "message": "居然没有神人tag了？", "gold_polarity": "negative", "gold_intensity": "2", "pred": {"polarity": "negative", "intensity": 2, "confidence": 0.8}}
+{"idx": 160, "message": "精二望的立绘那个v就是在going……🤤", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.85}}
+{"idx": 161, "message": "干嘛…", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 2, "confidence": 0.8}}
+{"idx": 162, "message": "望逼你们看了吗！一切自愿", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 163, "message": "这个凶手的演员拉完了", "gold_polarity": "negative", "gold_intensity": "5", "pred": {"polarity": "negative", "intensity": 5, "confidence": 0.9}}
+{"idx": 164, "message": "这个系列请一直更下去好吗。好想看你解说赌场杀人案那期！！！", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 165, "message": "发这种干货的视频怕不是小陈在考本复习正好拿我们当复习材料了。。。", "gold_polarity": "negative", "gold_intensity": "2", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 166, "message": "每日一问，证考了没[doge]", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 167, "message": "一个茶厂的技术员也跟我说过冰滴法泡茶最好喝", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.0}}
+{"idx": 168, "message": "谁懂新的联动活动只有巴克什没有的救赎感，现在绝巴老塞多的一匹，跑刀也不好跑，联动活动还没有，力竭了[笑哭][笑哭]", "gold_polarity": "mixed", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 169, "message": "这一期真正令我感到惊讶的是：受害者都惨成这样了，竟然还有这么多人在质疑他“为什么不反抗”“为什么不逃跑”“为什么不求救”[辣眼睛]", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 170, "message": "挺搞笑的，受害者姐姐因为亲生母亲摇她就被强行剥夺抚养权转会，受害者被虐待20年没一个保护组织出面。", "gold_polarity": "mixed", "gold_intensity": "4", "pred": {"polarity": "mixed", "intensity": 4, "confidence": 0.9}}
+{"idx": 171, "message": "这孩子真坚强，哦，不能称之为孩子，这个人真的很坚强，祝后续一切顺利，大难不死必有后福。", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 172, "message": "雷霆素材和神人剪辑", "gold_polarity": "neutral", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 173, "message": "@__唄__ 帮我刷一万遍这个视频谢谢喵", "gold_polarity": "neutral", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 174, "message": "她们是女同事吧[思考]", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 175, "message": "他们举办地点在这[doge]", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 176, "message": "完了，这波贪了[笑哭]该春晚看的", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 177, "message": "再推凿你吗", "gold_polarity": "negative", "gold_intensity": "5", "pred": {"polarity": "negative", "intensity": 5, "confidence": 0.95}}
+{"idx": 178, "message": "希希芙应该加入维多利亚家政当女仆，这样就可以挣很多钱 因为，仆芙钱进[doge]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.9}}
+{"idx": 179, "message": "我们绝区零浅草榜第一名[笑哭]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 180, "message": "神TM肿瘤，你是真有意思", "gold_polarity": "negative", "gold_intensity": "5", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 181, "message": "我看阿程视频有一阵子了，但是最近才粉的，主要是&#34;穷游&#34;不是我的喜欢的类型，外网的Vanlife一直是名列前茅的的旅游细项，可能是刻印，我喜欢的一直是比较美式的Vanlife的房车旅游，于是看了拳头和十三要的视频的详细规划与执行，我开始萌发也想房车旅行的念头，看了昕球漫记(已拆夥...叹)的杰出影像与审美我又兴起想自己改造房车视频，看了漠生铁铁的频道的极限环境专业--又想挑战自己的极地房车生活的专业，东看西看、也努力存钱，但始终没有踏出开始行动的第一步，毕竟想靠工资赚到一台房车哪那么容易，于是一年又一年，左看右看，我才惊觉自己是想法的巨人、行动的侏儒，而阿程从一开始的小乌龟到现在稍微豪华一点的三轮电车，他挨冻吃苦，却已经游历大半个中国了，即便是简单载具，他走过的里程数、记录下的美景、一路的美食与风土人情，阿程付诸行动的勇气，让我汗颜到难以自持。 阿程是个巨人。", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.9}}
+{"idx": 182, "message": "最近播放量有点低迷，能留下来的都是真爱粉", "gold_polarity": "neutral", "gold_intensity": "2", "pred": {"polarity": "neutral", "intensity": 2, "confidence": 0.8}}
+{"idx": 183, "message": "@喜欢吃猪血糕的哥斯拉", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.8}}
+{"idx": 184, "message": "你说这东西耗时间我认了，但是耗时不等于东西好，更不等于东西贵，现代 cnc 雕刻机 激光雕刻机，千百倍效率，精度更不是一个量级，有些古法只适合做视频，不适合做商品", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "mixed", "intensity": 3, "confidence": 0.9}}
+{"idx": 185, "message": "当我看到山白老师手的那一刻，我真的很难想象是什么让老师坚持做那么久的。有采访说老师是零零后，一位年轻人，却拥有着这样的一双粗糙、布满伤痕的手，真的很佩服老师有这样的勇气和毅力。每一次看到老师的作品，都有一种被震撼的感觉，古人所描述的东西经过时光和岁月的沉淀就那么活灵活现的展现在了眼前，或许在这一刻我明白了为什么老师会坚持做那么久。或许当有后来人看到老师创作的视频，并去了解每一件器物背后的底蕴和工艺时，我们的文化也算是传承下去了", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 4, "confidence": 0.95}}
+{"idx": 186, "message": "[大哭]他每次跑路都遇不到人，我每次跑路的时候全是人，还没跑到哪了，就被人踹死了", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 187, "message": "好听啊", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 188, "message": "天天说不要刻板印象，反而又给男性贴刻板印象", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.9}}
+{"idx": 189, "message": "别再说什么男的理性了，还光吐槽解决不了问题，人家是成年人用别人教吗？诉苦懂吗？懂什么叫诉苦吗？人家这个时候需要的无条件支持，然后就能自己解决事情了", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 190, "message": "我说什么来着，只撑得了一期就会回归神人寞状态吧[笑哭]，还真是", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 191, "message": "他们不让你打游戏是因为你太乖了，你要是打架斗殴，泡吧，三天两头去和警察叔叔谈谈心。他们就会同意你打游戏了[藏狐][藏狐][藏狐]", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.8}}
+{"idx": 192, "message": "你们一个个，都是想扛下炮火的啊 一个个都是家人侠啊[doge]", "gold_polarity": "positive", "gold_intensity": "2", "pred": {"polarity": "positive", "intensity": 2, "confidence": 0.8}}
+{"idx": 193, "message": "无论是黑他采访，吃饭，还是发型，说白了都是不想承认他实力不足的事实，很多人刻在骨子里的思维，就像“我家孩子可聪明了，就是没好好学习”一样。", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 194, "message": "“既生杨，河升镇”这句话终究还是印证了吗[笑哭]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.8}}
+{"idx": 195, "message": "省流: 大家不要污蔑小杨历史最差，仅是历史倒数第四差而已[doge]", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 196, "message": "滹沱的剧情都有人骂，硕工业发刀，动不动就哭，反正就是人类太多，物种多样性还在刷新", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 197, "message": "天泉来了三百弟子，折了三百把刀，致使江湖十年不闻钱雨声。 狂澜一百弟子随大帅时九歌从北面杀穿到中渡桥时，仅剩十五人，等打完之后也仅余大帅时九歌、大师兄沈渊（怀疑他也死了，因为狂澜现任大师兄不是他）等不足五指之数。而且因为李祚那个狗砸，中渡桥起了梦傀之灾，时九歌得信后急忙前往北岸一人一枪独灭梦傀之灾，其余狂澜弟子作为战后少数有组织的战斗力量互送流民南下。 墨门首批弟子皆战死中渡桥，仅有鹏长老带领的二批支援弟子幸免。封龙书院除少数妇孺外，尽殁。直接一战打的墨门长老差点儿道心破碎，封山派复起。 这是来中渡桥的三个主要门派，剩下的青溪、孤云、文津馆、人数比较少，但也做出了巨大牺牲。 江南梨园弟子虽未能亲自到场，但也捐了好大一笔军资，且这笔钱真的被镖师送到了滹沱。 剩下的门派，九流门此时尚未成立，醉花阴、无心谷、三更天则没有明确表现有人到场", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.9}}
+{"idx": 198, "message": "过年了看点高兴的吧，燕云二傻（三傻赵二缺席）祝您新年快乐！平安喜乐棒棒棒！冯大哥一如既往负责搞笑[吃瓜]", "gold_polarity": "positive", "gold_intensity": "4", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 199, "message": "总结:带不了复的都可以搭配这个密卷", "gold_polarity": "neutral", "gold_intensity": "1", "pred": {"polarity": "neutral", "intensity": 1, "confidence": 0.0}}
+{"idx": 200, "message": "牢绘还是忘不了他的可爱狗，蕾姆", "gold_polarity": "positive", "gold_intensity": "3", "pred": {"polarity": "positive", "intensity": 3, "confidence": 0.9}}
+{"idx": 201, "message": "带这个秘卷就只能通灵反手，只能娱乐，除非你特别能抢节奏，不然包输的", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 3, "confidence": 0.85}}
+{"idx": 202, "message": "其实手术中有一种最恐怖的情况，就是“术中知晓”！！！。患者会在麻醉后悄悄恢复意识（一般最先恢复听觉），但是在肌松药和镇痛、镇静药的作用下患者无力呼喊和求救。患者会听到医生交流的声音，医疗器械的声音。若此时镇痛药如芬太尼作用下降或者被逐渐代谢那将会是最最最恐怖的医疗灾难！患者能够清楚的感受到皮肉被切开，内脏被拉扯，所有的疼痛侵袭而来，却又不能呼喊求救或者正真的醒来，就是清醒➕剧痛➕瘫痪的模式！！会给患者带来严重的心理创伤，患上创伤应激障碍，会使患者连续噩梦，濒死感，逃避医疗。但是这种情况极少，多数发生在吸毒者身上，因为吸毒患者滥用吗啡，芬太尼等阿片受体激动剂，身体早已出现耐药性，到了术中用镇痛药效果大打折扣！所以一定要远离毒品！！！", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 203, "message": "省流：入职影视飓风会拍你割包皮", "gold_polarity": "negative", "gold_intensity": "3", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}
+{"idx": 204, "message": "我做bao pi是局麻，扎了三四针没麻，不敢和他们说，硬生生挺了四十分钟[大哭]夹开，切除，缝合，马上挺过去了医生说再缝几针得了[大哭]做完手术都在那个床没敢走出手术室[大哭]", "gold_polarity": "negative", "gold_intensity": "4", "pred": {"polarity": "negative", "intensity": 4, "confidence": 0.9}}

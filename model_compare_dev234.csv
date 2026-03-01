@@ -1,0 +1,4 @@
+﻿file,path,total,json_parse_rate,polarity_acc,polarity_macro_f1,intensity_mae,intensity_scored_n,valid_gold_polarity_n
+pred_deepseek_test.jsonl,pred_deepseek_test.jsonl,795,1.0,0.815094,0.789208,0.671698,795,795
+pred_doubao_test.jsonl,pred_doubao_test.jsonl,795,1.0,0.752201,0.708611,0.76478,795,795
+pred_qwen_test.jsonl,pred_qwen_test.jsonl,795,1.0,0.715723,0.57809,0.758491,795,795
